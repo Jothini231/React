@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    font-family: "inter",sans-serif;
+}
+
+.app-container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.app-container h1{
+    color:#0f0549;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 10px opx;
+}
+
+.qr-code-image{
+    padding: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+ .input-label{
+    align-self: flex-start; 
+    display: block;
+    margin: 8px;
+    color: #0f0549;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+input[type="text"]{
+    padding: 8px 12px;
+    margin-bottom: 20px;
+    width: 100%;
+    font-size: 16px;
+    border: 2px solid #0f0549;
+} 
+
+.button-container {
+  display: flex;
+  gap: 15px; /* space between buttons */
+  margin-top: 10px;
+  /* align-self: flex-start;  */
+}
+
+button {
+  padding: 15px 20px;
+  font-size: 18px;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.generate-button {
+  background-color: #0f0549;
+}
+
+.generate-button:disabled{
+    background-color: #cec9ee;
+    cursor: not-allowed;
+}
+
+.download-button {
+  background-color: #199b4f;
+}
