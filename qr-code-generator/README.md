@@ -1,7 +1,9 @@
 QR Code Generator 🚀
+
 A modern, responsive QR Code Generator built with React. This application allows users to input text or a URL and instantly generate a downloadable QR code image with custom dimensions.
 
 ✨ Features
+
 Dynamic Generation: Create QR codes in real-time based on user input.
 
 Custom Sizing: Adjust the image size (e.g., 150px, 300px) dynamically.
@@ -13,6 +15,7 @@ Modern UI: Clean, centered interface using the "Inter" font and a professional c
 Loading Feedback: Displays a "please wait..." message while the image is being fetched.
 
 🛠️ Tech Stack
+
 Framework: React.js
 
 Language: JavaScript (ES6+)
